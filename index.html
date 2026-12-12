@@ -1,1 +1,170 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى رودي ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap');
+
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#fff8fa;
+ color:#684b54;
+ font-family:'Tajawal',sans-serif;
+}
+.cover{
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:30px 20px;
+ background:radial-gradient(#f7dce5 1px,transparent 1px);
+ background-size:20px 20px;
+}
+.paper{
+ background:#fff;
+ padding:40px 25px;
+ max-width:650px;
+ width:100%;
+ border:1px solid #f0dce3;
+ box-shadow:5px 8px 0 #f5e4e9;
+ transform:rotate(-1deg);
+}
+.sticker{font-size:35px}
+h1{
+ font-family:'Amiri',serif;
+ font-size:65px;
+ color:#d78ca5;
+ margin:15px 0;
+}
+.subtitle{font-size:17px;color:#a67c8b}
+button{
+ border:0;
+ background:#d98da8;
+ color:white;
+ padding:13px 28px;
+ border-radius:30px;
+ font-family:inherit;
+ font-size:16px;
+ cursor:pointer;
+ margin-top:20px;
+}
+section{
+ max-width:750px;
+ margin:55px auto;
+ padding:25px;
+ text-align:center;
+}
+h2{
+ font-family:'Amiri',serif;
+ color:#cf829e;
+ font-size:32px;
+}
+.note{
+ background:white;
+ padding:30px;
+ border:1px dashed #e5aabe;
+ line-height:2.3;
+ font-size:19px;
+ box-shadow:3px 5px 0 #f4e2e9;
+}
+.memories{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:18px;
+}
+.memory{
+ background:white;
+ padding:16px;
+ transform:rotate(-1deg);
+ box-shadow:2px 5px 12px #ead8df;
+}
+.memory:nth-child(even){transform:rotate(2deg)}
+.memory .emoji{font-size:48px}
+.memory p{line-height:1.8}
+footer{
+ text-align:center;
+ padding:35px;
+ color:#c18a9c;
+}
+</style>
+</head>
+<body>
+
+<div class="cover">
+ <div class="paper">
+  <div class="sticker">🎀 ♡ 🌷</div>
+  <p class="subtitle">A little surprise made with love</p>
+  <h1>رودي</h1>
+  <p>هذا المكان الصغير كله لكِ.</p>
+  <p>لأن يوم ميلادك يستحق شيئاً مميزاً.</p>
+  <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+   افتحي رسالتك ♡
+  </button>
+ </div>
+</div>
+
+<section id="letter">
+ <h2>إلى رودي، في يوم ميلادك ♡</h2>
+ <div class="note">
+  رودي، من أول يوم طلعنا فيه أنا وياك حبيتك.
+  حبيت كيف كنتِ مرتاحة معي وتسولفين بكل عفوية،
+  وحبيت أول غداء جمعنا من ماكدونالدز.
+  <br><br>
+  أحب ضحكتك وسوالفك، وأحب أشوفك مبسوطة،
+  لأن سعادتك تسعدني أكثر مما تتخيلين.
+  <br><br>
+  أحب صوتك لما تقولين بيب، وأحب لما تمسكين يدي،
+  وأحب خجلك لما أمدحك.
+  <br><br>
+  سويت لك هذا المكان عشان يكون ذكرى صغيرة
+  من يومك الجميل، وعشان تعرفين قد إيش أنتِ غالية علي.
+  <br><br>
+  كل عام وأنتِ بخير يا رودي،
+  وأتمنى تكون أيامك كلها فرح وضحكات،
+  وأكون دائماً سبباً في ابتسامتك.
+  <br><br>
+  أحبك ♡
+ </div>
+</section>
+
+<section>
+ <h2>ذكرياتنا الصغيرة 📸</h2>
+ <div class="memories">
+  <div class="memory">
+   <div class="emoji">🌧️</div>
+   <h3>يوم المطر</h3>
+   <p>وأنتِ تصورين المطر وأنا أراقبك وأبتسم.</p>
+  </div>
+  <div class="memory">
+   <div class="emoji">🍟</div>
+   <h3>أول غداء</h3>
+   <p>ماكدونالدز، وبداية ذكرى أحبها.</p>
+  </div>
+  <div class="memory">
+   <div class="emoji">🤍</div>
+   <h3>أول طلعة</h3>
+   <p>يوم حسيت إن سوالفك ووجودك شيء مختلف.</p>
+  </div>
+  <div class="memory">
+   <div class="emoji">🎀</div>
+   <h3>تفاصيلك</h3>
+   <p>بيب، وضحكتك، ويدك بيدي.</p>
+  </div>
+ </div>
+</section>
+
+<footer>
+ صنع بكل الحب لرودي ♡
+<br>
+Happy Birthday 🌷
+</footer>
+
+</body>
+</html>
+
